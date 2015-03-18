@@ -14,17 +14,21 @@ It supports Intel SandyBridge and IvyBridge architectures, running on Linux 3.x 
 FoREST gives significant energy savings on several benchmarks including the NAS OpenMP suite, when compared to regular Linux DVFS policies (`ondemand`, `powersave`) and other DVFS controllers (`Granola`, `Beta-Adaptive`). Results are shown in the following figures:
 
 ### System energy savings compared to `ondemand`
-![http://wiki.forest-dvfs.googlecode.com/git/Images/energy_system.png](http://wiki.forest-dvfs.googlecode.com/git/Images/energy_system.png)
+<p align='center'>
+[[https://raw.githubusercontent.com/wiki/LittleWhite-tb/forest-dvfs/images/energy_system.png]]
+</p>
 
 FoREST can save significant amounts of energy at the system level compared to `ondemand` at nearly no cost on performance.
 
 ### Execution time normalized over `ondemand` (1 means 100% of the execution time when using `ondemand`)
-![http://wiki.forest-dvfs.googlecode.com/git/Images/time.png](http://wiki.forest-dvfs.googlecode.com/git/Images/time.png)
+<p align='center'>
+[[https://raw.githubusercontent.com/wiki/LittleWhite-tb/forest-dvfs/images/time.png]]
+</p>
 
 FoREST does not increase the execution time by more than 5% compared to `ondemand`.
 
 ### Reference
-- [Reactive DVFS Control For Multicore Processors at IEEExplore](http://dx.doi.org/10.1109/GreenCom-iThings-CPSCom.2013.41) ([PrePrint PDF](http://wiki.forest-dvfs.googlecode.com/git/forest.pdf))
+- [Reactive DVFS Control For Multicore Processors at IEEExplore](http://dx.doi.org/10.1109/GreenCom-iThings-CPSCom.2013.41) ([PrePrint PDF](https://raw.githubusercontent.com/wiki/LittleWhite-tb/forest-dvfs/files/forest.pdf))
 
 ```
 @INPROCEEDINGS{HPG13,
